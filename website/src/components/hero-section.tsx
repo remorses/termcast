@@ -31,8 +31,6 @@ export function HeroSection() {
         animSpeed={3}
         gamma={0.8}
         enableMask={false}
-        fluidStrength={0.2}
-        fluidCurl={80}
       />
 
       {/* Foreground content */}
